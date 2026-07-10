@@ -1,0 +1,6 @@
+{
+  "name": "TPBank Digital Webview",
+  "description": "Hệ sinh thái số TPBank: Quản lý lịch sử giao dịch, đặt vé máy bay, khách sạn, ví điện tử thông minh và thông báo đẩy thời gian thực.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
